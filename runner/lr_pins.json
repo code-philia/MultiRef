@@ -1,0 +1,80 @@
+{
+  "schema": "lean-opencode-pins/1",
+  "note": "OpenCode-only lean runner pins.  Hashes, versions and limits are those of the frozen study runtime.  The package inventory lists the 24 files of runtime_core/ shipped next to the runner (a byte-identical subset of the frozen package); it is re-derived with lr_bank.snapshot_inventory.  Locations (binaries, package folder, registry) are not pinned: lr_paths.complete_pins adds them from the settings.",
+  "runtime": {
+    "opencode": {
+      "sha256": "135ac3f86c43f2a22328a3554fec5f0bc57d71576077902661bc38dac34871fd",
+      "version": "1.19.0"
+    },
+    "rg": {
+      "sha256": "e62198eb19b136b88c330af83647b5a962cb99b6b1f066758568f12de1974849"
+    },
+    "bwrap": {
+      "sha256": "e318903862396f96de3df57264e0158682b952fd3fb53ac23d876413e7b30f71"
+    }
+  },
+  "snapshot": {
+    "package": "runtime_core",
+    "n_files": 24,
+    "code_inventory_sha256": "57d2ba6ea024f26d1b4838b4c8735a674370fde0cdcaf0e6e422eaf6e54d20bb",
+    "code_sha256": {
+      "__init__.py": "1f8cf6c67023eee0372dd53acc82a09895bf3c3bf9d4cdd4a99861fa3187fb07",
+      "arms/__init__.py": "a6761efb6874e84e4a78ba5064c363d70b01fcb30697f7a1c9a1e1a2e332ee6e",
+      "arms/registry.py": "1d3a75c060d2eeace71a98b7b56eb0bc1efe18b6a19dda8c0dd059d3c864955b",
+      "campaign_funding.py": "e133cde69f989b385b5a152ea9a623afd99770be95266ab150581f290699ad3a",
+      "evaluation/__init__.py": "3db1e7fc1f45722001bedf0dabba90f1fe66940426c34a50f8added2dba14ebb",
+      "evaluation/method_names.py": "f11632cc73c7496ac7b9be49567659c215590f65ed5fc01667681a906dc8e90e",
+      "evaluation/native.py": "6e9201f3ca8a95908b7910a08fe90fb34c2826a41c1a6a8d7ba1db1c985c91ca",
+      "evaluation/provenance.py": "727b2c59294a380682c47a31f257f57131890689980ea7d2e1c121948f930d29",
+      "runtime/__init__.py": "212d94ffdb2a5b080622a9be5bed0bec658f68edde0c42c618a36147c01c5d2b",
+      "runtime/accounting.py": "ddc5a2b34c82aa1f30d915726905db15e03d9182f9cd4d8df9eec06f679c015c",
+      "runtime/amendments.py": "0db164202604c404df07a35b2ff232025d25b96eaa1886cb2f967094b499425f",
+      "runtime/artifacts.py": "47b4f26ba5d1fce37748786325c3795d2af531c3784cbdf4eaff43f100b882f4",
+      "runtime/backends.py": "fe56338f998714fffb277c0607bdfcf0a26f13f9e084836a1bb16c93f34ef762",
+      "runtime/budget.py": "3ffb16215ba80d2fdedbc646836771694d0fad77ee07e8931089270bfa4b729c",
+      "runtime/campaign.py": "fbfd4360bf58cbcceab0f26454c210e4573b56b08668ef1ef7ae6d4da0d34a07",
+      "runtime/campaign_budget.py": "e00873bc03aac06b745470bf1d76fff99d8048fb470e3c6a3ef9837b728d27b5",
+      "runtime/input_amendments.py": "53dd3787fa54b926d4a76cd0b36d19fe4f16ab01e9c7d389cdef60c2dca6439b",
+      "runtime/native_transport.py": "913f34514ef688376b69677056d804df392416c34ce32419a6564a6ee760a5bc",
+      "runtime/opencode.py": "f6dc463bca67bbc3844e88d4f825f032291f600453979085184d013cfdc334f5",
+      "runtime/protocol.py": "00ddcbab77845b6baa0babbccaa4f57fb9a959d2f91af9f5d7bc821e659bc334",
+      "runtime/quarantine_seal.py": "9afa546c3c7eb205ecce90c21390f2337b6a280030c0cf74def7b0c38e0f9ae7",
+      "runtime/sandbox_bash": "931bb23036543706d8d22ac5e70fdc0b332429b6d1fb5d3fe9dee62ef3ca1283",
+      "runtime/transport.py": "4a398c55e3b741002a9c8c7c9865ab88c0b4fa839474399e3dfc1aa0b98826de",
+      "runtime/workspace.py": "4c5a346b46b4e8d6be5ba55e9c00c11d2ce06b970dcf0b832a09c43616325196"
+    }
+  },
+  "generation_limits": {
+    "requests": 60,
+    "seconds": 900,
+    "usd": 1.45,
+    "input_tokens": 10000000,
+    "output_tokens": 1000000,
+    "output_tokens_per_request": 16384
+  },
+  "provider": {
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-flash"
+  },
+  "common_guidance": "",
+  "common_guidance_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "tariff": {
+    "uncached_input_per_million": 0.3,
+    "cached_input_per_million": 0.006,
+    "output_per_million": 1.2
+  },
+  "agent_profile": {
+    "native_system_and_tools": true,
+    "custom_system_prompt": false,
+    "subagents": false,
+    "tool_network_access": false,
+    "model_context_window": 1000000,
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "provider_retries": 0
+  },
+  "storage_floor_bytes": 10737418240,
+  "source_protocol": {
+    "sha256": "9b410fc89d1a636c30b88a013a782028fb2ef4ce5d9cc2faffbec7dbc03a3c45"
+  }
+}

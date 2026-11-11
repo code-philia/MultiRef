@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multiref"
+version = "1.0"
+description = "Reference packets of verbatim excerpts of historical step definitions, chosen by gap-guided retrieval"
+requires-python = ">=3.12"
+dependencies = ["tree-sitter==0.25.2", "tree-sitter-go==0.25.0", "tree-sitter-java==0.23.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+multiref = ["config.json"]

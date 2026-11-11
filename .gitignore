@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+studies/
+outputs/
+inputs/
+packets/
+scratch/
+.secrets/
+*.env
+.env

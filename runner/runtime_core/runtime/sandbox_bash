@@ -1,0 +1,3 @@
+#!/bin/sh
+# Isolate shell descendants from network; the parent OpenCode process uses the receipt proxy.
+exec /usr/bin/unshare --user --map-root-user --net -- /bin/bash "$@"

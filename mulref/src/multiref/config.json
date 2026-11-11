@@ -1,0 +1,38 @@
+{
+  "retrieval": {
+    "gap_words": 20,
+    "max_units": 10,
+    "max_candidates_tried": 40,
+    "convention_example_units": 2
+  },
+  "languages": {
+    "python": {
+      "byte_budget": 3000,
+      "coverage_target": null,
+      "min_shared_words": 1,
+      "helper_code": ["none"]
+    },
+    "go": {
+      "byte_budget": 5000,
+      "coverage_target": 0.85,
+      "min_shared_words": 1,
+      "helper_code": ["none"]
+    },
+    "java": {
+      "byte_budget": 5000,
+      "coverage_target": null,
+      "min_shared_words": 2,
+      "helper_code": ["full", "signature", "none"]
+    }
+  },
+  "python": {
+    "resource_dir": "features/steps/test_files",
+    "resource_loaders": {"test_docx": ".docx", "test_file": ""}
+  },
+  "go": {
+    "always_shown_imports": ["testing", "godog"]
+  },
+  "existing_answer_file": {
+    "min_new_words": 2
+  }
+}
