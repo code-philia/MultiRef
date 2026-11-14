@@ -2,13 +2,6 @@
 
 <p align="center"><strong>Information gap-guided retrieval for project-specific test generation agents</strong></p>
 
-<p align="center">
-    <a href="https://www.python.org/">
-        <img alt="Python 3.12+" src="https://img.shields.io/badge/Python-3.12+-1f425f.svg?color=purple">
-    </a>
-    <img alt="Languages" src="https://img.shields.io/badge/targets-Python%20%7C%20Go%20%7C%20Java-blue">
-    <img alt="Agent" src="https://img.shields.io/badge/agent-OpenCode%201.19.0-green">
-</p>
 
 ---
 
