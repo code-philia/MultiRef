@@ -1,11 +1,3 @@
-<h1 align="center">MulRef</h1>
-
-<p align="center"><strong>Information gap-guided retrieval for project-specific test generation agents</strong></p>
-
-
----
-
-Code for *Enhancing Project-Specific Test Generation Agent via Information Gap-Guided Retrieval*.
 
 ## 👋 Overview
 
